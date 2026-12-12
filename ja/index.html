@@ -86,6 +86,7 @@
           <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Palmera Module</a><b>50</b></li>
           <li class="other">その他のリポジトリ<b>14</b></li>
         </ul>
+        <a class="compare" href="#activity">期間別の比較 <span aria-hidden="true">↓</span></a>
       </figure>
     </section>
 
@@ -100,9 +101,9 @@
       <details id="evenfire" open>
         <summary><small aria-hidden="true">01</small><strong>Evenfire</strong><span>AI基盤</span></summary>
         <div class="case">
-          <p>同じSlackチャンネルに複数のボットがいると、あるボットへの承認が別のボットの操作に適用されることがありました。そこで、ツールの利用申請を送信元のボットに紐づけ、複数の申請のうちどれに対する返信か特定できない場合は、承認を保留するようにしました。</p>
-          <p>エージェントの実行基盤やMCPツールとの連携、Kubernetes上で障害発生後にサービスを復旧する仕組みも開発しています。</p>
-          <p><a href="https://github.com/evenfire-ai/evenfire">Evenfireのリポジトリ <span aria-hidden="true">↗</span></a></p>
+          <p>AIエージェントとツールをMCPでつなぐ実行基盤を開発しています。各チームは自社の環境で運用し、エージェントに任せる操作と人の承認が必要な操作を設定できます。</p>
+          <p>開発にもコーディングエージェントを活用しています。期待する動作を定義し、差分をレビューしたうえで、ツールの障害やKubernetes上のサービス再起動時の挙動をテストします。</p>
+          <p><a href="https://github.com/evenfire-ai/evenfire/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">マージ済みのPR <span aria-hidden="true">↗</span></a> · <a href="https://github.com/evenfire-ai/evenfire/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80+in%3Atitle+test">テスト関連のPR <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="safe">
@@ -119,6 +120,38 @@
           <p><a href="https://nexuain.com/?lang=ja">Nexuainのサイト <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
+    </section>
+
+    <section id="activity">
+      <h2>公開プルリクエスト</h2>
+      <div class="comparison">
+        <div>
+          <p class="change"><strong>+60.7%</strong> 直近90日間のマージ件数の増加率</p>
+          <p>直近90日間にマージされた私のPRは、前の90日間の61件から98件に増えました。<a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2026-09-13..2026-12-11+repo%3Aevenfire-ai%2Fevenfire&amp;type=pullrequests">このうち83件はEvenfire</a>で、AIエージェントを運用するチーム向けのツールを開発しています。</p>
+        </div>
+        <table>
+          <caption>2026年12月11日（UTC）までにマージ</caption>
+          <thead><tr><th scope="col">期間</th><th scope="col">直近</th><th scope="col">前期</th></tr></thead>
+          <tbody>
+          <tr>
+            <th scope="row">90日間</th>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2026-09-13..2026-12-11&amp;type=pullrequests" title="2026-09-13 – 2026-12-11">98</a></td>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2026-06-15..2026-09-12&amp;type=pullrequests" title="2026-06-15 – 2026-09-12">61</a></td>
+          </tr>
+          <tr>
+            <th scope="row">1年間</th>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2025-12-12..2026-12-11&amp;type=pullrequests" title="2025-12-12 – 2026-12-11">165</a></td>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2024-12-12..2025-12-11&amp;type=pullrequests" title="2024-12-12 – 2025-12-11">35</a></td>
+          </tr>
+          <tr>
+            <th scope="row">5年間</th>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2021-12-12..2026-12-11&amp;type=pullrequests" title="2021-12-12 – 2026-12-11">252</a></td>
+            <td><a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80+merged%3A2016-12-12..2021-12-11&amp;type=pullrequests" title="2016-12-12 – 2021-12-11">10</a></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="method">各行は同じ長さの連続する2期間を比較しています。PRの件数は活動量の目安で、変更の規模によっても変わります。</p>
     </section>
 
     <section id="writing">

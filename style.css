@@ -200,3 +200,23 @@ footer .brand { font-size: 1.35rem }
   .primary { transition: background-color .18s ease }
   .grid span { transition: opacity .16s ease }
 }
+
+.compare { display: inline-flex; gap: .5em; align-items: center; min-height: 44px; font-size: .94rem; font-weight: 620 }
+.comparison { display: grid; grid-template-columns: 52% 43%; gap: 5%; border-top: var(--rule); padding-top: 1.4rem; align-items: start }
+.comparison p { line-height: 1.55; font-size: clamp(1.04rem, 1.5vw, 1.19rem); max-width: 46ch }
+.change { font-weight: 650; margin-bottom: 1rem }
+.change strong { display: block; color: var(--blue); font-size: clamp(2.4rem, 4vw, 3.75rem); letter-spacing: -.055em; line-height: 1.15 }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums }
+caption { text-align: left; color: var(--muted); font-size: .9rem; margin-bottom: .65rem }
+tr { border-bottom: 1px solid var(--line) }
+th, td { padding: 0; text-align: right }
+th:first-child { text-align: left }
+th { font-weight: 600 }
+thead th { font-size: .9rem; padding-bottom: .5rem; color: var(--muted) }
+td a { display: block; padding-block: .6rem; font-size: 1.1rem; font-weight: 660 }
+.comparison a { text-decoration: underline; text-decoration-thickness: 1px }
+.comparison a:hover { text-decoration-thickness: 2px }
+.method { font-size: .9rem; margin-top: 1.25rem; color: var(--muted) }
+@media (max-width: 800px) {
+  .comparison { grid-template-columns: 1fr; gap: 1.6rem }
+}
