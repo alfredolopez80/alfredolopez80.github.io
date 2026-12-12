@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alfredo López — IA aplicada, MCP y sistemas distribuidos</title>
+  <meta name="description" content="Ingeniero de plataformas de IA en Vigo. Conoce mi trabajo en Evenfire, Kubernetes, integraciones MCP y cuentas inteligentes de Safe en más de 25 redes EVM.">
+  <link rel="canonical" href="https://alfredolopez80.github.io/es/">
+  <link rel="alternate" hreflang="en" href="https://alfredolopez80.github.io/">
+  <link rel="alternate" hreflang="es" href="https://alfredolopez80.github.io/es/">
+  <link rel="alternate" hreflang="ja" href="https://alfredolopez80.github.io/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://alfredolopez80.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Alfredo López — IA aplicada, MCP y sistemas distribuidos">
+  <meta property="og:description" content="Ingeniero de plataformas de IA en Vigo. Conoce mi trabajo en Evenfire, Kubernetes, integraciones MCP y cuentas inteligentes de Safe en más de 25 redes EVM.">
+  <meta property="og:url" content="https://alfredolopez80.github.io/es/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/20690133?v=4">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/monogram.svg">
+  <link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/language.js"></script>
+  <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "inLanguage": "es",
+      "url": "https://alfredolopez80.github.io/es/",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Alfredo López",
+        "alternateName": "Alfredo Javier Lopez Herize",
+        "url": "https://alfredolopez80.github.io/",
+        "jobTitle": "Applied AI & Technical Deployment Lead",
+        "sameAs": [
+          "https://github.com/alfredolopez80",
+          "https://www.linkedin.com/in/alfredolopez80/"
+        ],
+        "knowsAbout": [
+          "AI agents",
+          "Model Context Protocol",
+          "Kubernetes",
+          "Ethereum",
+          "Distributed systems"
+        ]
+      }
+    }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header>
+    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <nav aria-label="Navegación principal">
+      <a href="#work">Proyectos</a>
+      <a href="#writing">Artículos</a>
+      <a href="#about">Sobre mí</a>
+      <span class="language">
+        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English">EN</a> /
+        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a> /
+        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語">日本語</a>
+      </span>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1>Desarrollo<br>agentes de IA<br><span>para producción.</span></h1>
+        <p>Desde el análisis del problema hasta el despliegue, trabajo con IA, sistemas distribuidos y Ethereum.</p>
+        <div class="actions">
+          <a class="primary" href="#work">Ver proyectos ↓</a>
+          <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+        </div>
+      </div>
+      <figure>
+        <figcaption>PR públicos fusionados<small>Dic 2026</small></figcaption>
+        <div class="grid" aria-hidden="true"></div>
+        <ul class="legend">
+          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire">Evenfire</a><b>142</b></li>
+          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments">Safe Deployments</a><b>56</b></li>
+          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module</a><b>50</b></li>
+          <li class="other">Otros repositorios<b>14</b></li>
+        </ul>
+      </figure>
+    </section>
+
+    <div class="stats" role="group" aria-label="Actividad a diciembre de 2026">
+      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4500+</span>Commits en Evenfire</a>
+      <a href="#about"><span class="number">13+</span>Años en redes</a>
+      <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80"><span class="number">25+</span>Redes EVM</a>
+    </div>
+
+    <section id="work">
+      <h2>Proyectos destacados</h2>
+      <details id="evenfire" open>
+        <summary><strong>Evenfire</strong><span>Infraestructura de IA</span></summary>
+        <div class="case">
+          <p>Dos bots en un mismo canal de Slack podían confundir una aprobación. Vinculé cada solicitud de uso de herramientas al bot que la generó. Si hay varias solicitudes pendientes y la respuesta es ambigua, todas quedan en espera.</p>
+          <p>También desarrollo el entorno de ejecución de agentes, las integraciones MCP y los mecanismos de recuperación de servicios en Kubernetes.</p>
+          <p><a href="https://github.com/evenfire-ai/evenfire">Explorar Evenfire ↗</a></p>
+        </div>
+      </details>
+      <details id="safe">
+        <summary><strong>Safe &amp; Palmera Module</strong><span>Cuentas inteligentes</span></summary>
+        <div class="case">
+          <p>Al desconectar una cuenta Safe podían quedar roles activos. Corregí la revocación de múltiples roles en el módulo de Solidity y añadí pruebas de regresión para verificar los permisos tras la desconexión.</p>
+          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module ↗</a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Mis despliegues de Safe ↗</a></p>
+        </div>
+      </details>
+      <details id="nexuain">
+        <summary><strong>Nexuain</strong><span>IA aplicada</span></summary>
+        <div class="case">
+          <p>Fundé Nexuain para ayudar a empresas a automatizar procesos. Con los equipos que los ejecutan, defino qué pasos puede dar un agente, cuándo debe pedir aprobación y cómo retomar una tarea interrumpida. Desarrollo las aplicaciones web, las API y las integraciones que hacen posible ese flujo.</p>
+          <p><a href="https://nexuain.com/?lang=es">Visitar Nexuain ↗</a> · <a href="https://nexuain.com/blog/coding-agent-network-credential-limits?lang=es">Límites de red y credenciales para agentes ↗</a></p>
+        </div>
+      </details>
+    </section>
+
+    <section id="writing">
+      <h2>Artículos</h2>
+      <a class="article" href="https://nexuain.com/blog/coding-agent-hooks?lang=es">
+        <time datetime="2026-12-09">9 dic 2026</time>
+        <span>Cómo controlar llamadas con hooks en Claude Code y Codex ↗</span>
+      </a>
+      <a class="article" href="https://nexuain.com/blog/evm-vault-deposit-indexer-reorg-recovery?lang=es">
+        <time datetime="2026-12-09">9 dic 2026</time>
+        <span>Cómo recuperar depósitos de un vault tras una reorganización de la cadena EVM ↗</span>
+      </a>
+    </section>
+
+    <section id="about">
+      <h2>Sobre mí</h2>
+      <p>Soy Alfredo López, ingeniero de IA aplicada en Vigo, España. Trabajé más de 13 años en infraestructura crítica de telecomunicaciones y participé en cinco migraciones nacionales de red. Mantener el servicio durante esas transiciones marcó mi forma de diseñar plataformas de agentes y cuentas inteligentes.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn ↗</a>
+      <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
