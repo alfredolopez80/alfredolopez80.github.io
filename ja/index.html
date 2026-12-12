@@ -50,15 +50,15 @@
 <body id="top">
   <a class="skip" href="#main">本文へ移動</a>
   <header>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <nav aria-label="メインナビゲーション">
       <a href="#work">開発事例</a>
       <a href="#writing">技術記事</a>
       <a href="#about">自己紹介</a>
-      <span class="language">
-        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English">EN</a> /
-        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español">ES</a> /
-        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語" aria-current="page">日本語</a>
+      <span class="language" role="group" aria-label="言語">
+        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español">ES</a>
+        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語" aria-current="page">JA</a>
       </span>
     </nav>
   </header>
@@ -66,27 +66,31 @@
   <main id="main">
     <section class="hero">
       <div>
+        <p class="role">AIエンジニア <span>·</span> スペイン・ビーゴ</p>
         <h1>現場で役立つ<br>AIエージェントを<br><span>開発しています。</span></h1>
-        <p>AI、分散システム、Ethereumを軸に、課題の整理から設計、実装、本番運用までを手がけています。</p>
+        <p>チームが自社の環境でエージェントを運用できるよう、APIや承認フロー、実行基盤を設計・開発しています。</p>
         <div class="actions">
-          <a class="primary" href="#work">開発事例を見る ↓</a>
-          <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+          <a class="primary" href="#work">開発事例を見る <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <figure>
-        <figcaption>マージされた公開PR<small>2026年12月時点</small></figcaption>
+        <figcaption>
+          <a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80&amp;type=pullrequests"><strong>262</strong> マージされた公開PR</a>
+          <small>2026年12月時点</small>
+        </figcaption>
         <div class="grid" aria-hidden="true"></div>
         <ul class="legend">
-          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire">Evenfire</a><b>142</b></li>
-          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments">Safe Deployments</a><b>56</b></li>
-          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module</a><b>50</b></li>
+          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Evenfire</a><b>142</b></li>
+          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Safe Deployments</a><b>56</b></li>
+          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Palmera Module</a><b>50</b></li>
           <li class="other">その他のリポジトリ<b>14</b></li>
         </ul>
       </figure>
     </section>
 
     <div class="stats" role="group" aria-label="2026年12月時点の実績">
-      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4,500+</span>Evenfireへのコミット</a>
+      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4,543</span>Evenfireへのコミット</a>
       <a href="#about"><span class="number">13+</span>通信分野の経験年数</a>
       <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80"><span class="number">25+</span>EVMネットワーク</a>
     </div>
@@ -94,38 +98,45 @@
     <section id="work">
       <h2>主な開発事例</h2>
       <details id="evenfire" open>
-        <summary><strong>Evenfire</strong><span>AI基盤</span></summary>
+        <summary><small aria-hidden="true">01</small><strong>Evenfire</strong><span>AI基盤</span></summary>
         <div class="case">
           <p>同じSlackチャンネルに複数のボットがいると、あるボットへの承認が別のボットの操作に適用されることがありました。そこで、ツールの利用申請を送信元のボットに紐づけ、複数の申請のうちどれに対する返信か特定できない場合は、承認を保留するようにしました。</p>
           <p>エージェントの実行基盤やMCPツールとの連携、Kubernetes上で障害発生後にサービスを復旧する仕組みも開発しています。</p>
-          <p><a href="https://github.com/evenfire-ai/evenfire">Evenfireのリポジトリ ↗</a></p>
+          <p><a href="https://github.com/evenfire-ai/evenfire">Evenfireのリポジトリ <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="safe">
-        <summary><strong>Safe &amp; Palmera Module</strong><span>スマートアカウント</span></summary>
+        <summary><small aria-hidden="true">02</small><strong>Safe &amp; Palmera Module</strong><span>スマートアカウント</span></summary>
         <div class="case">
           <p>Safeを切り離した後も一部の権限が残る問題がありました。Solidityモジュールで複数のロールを解除する処理を修正し、切り離し後の権限を確認する回帰テストを追加しました。</p>
-          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module ↗</a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Safeのデプロイ実績 ↗</a></p>
+          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module <span aria-hidden="true">↗</span></a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Safeのデプロイ実績 <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="nexuain">
-        <summary><strong>Nexuain</strong><span>AIの業務活用</span></summary>
+        <summary><small aria-hidden="true">03</small><strong>Nexuain</strong><span>AIの業務活用</span></summary>
         <div class="case">
           <p>企業の業務自動化を支援するため、Nexuainを創業しました。現場の担当者とともに、エージェントに任せる作業、人の承認が必要な場面、中断後の再開方法を決め、WebアプリケーションやAPI、外部サービスとの連携を実装しています。</p>
-          <p><a href="https://nexuain.com/?lang=ja">Nexuainのサイト ↗</a> · <a href="https://nexuain.com/blog/coding-agent-network-credential-limits?lang=ja">エージェントのネットワークと認証情報の利用制限 ↗</a></p>
+          <p><a href="https://nexuain.com/?lang=ja">Nexuainのサイト <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
     </section>
 
     <section id="writing">
-      <h2>技術記事</h2>
+      <div class="section-title">
+        <h2>技術記事</h2>
+        <a href="https://nexuain.com/blog?lang=ja">記事一覧 <span aria-hidden="true">↗</span></a>
+      </div>
       <a class="article" href="https://nexuain.com/blog/coding-agent-hooks?lang=ja">
         <time datetime="2026-12-09">2026年12月9日</time>
-        <span>Claude CodeとCodexのフックによるツール呼び出しの制御 ↗</span>
+        <span>Claude CodeとCodexのフックによるツール呼び出しの制御</span>
       </a>
       <a class="article" href="https://nexuain.com/blog/evm-vault-deposit-indexer-reorg-recovery?lang=ja">
         <time datetime="2026-12-09">2026年12月9日</time>
-        <span>EVMチェーンの再編後にVaultの入金記録を修正する方法 ↗</span>
+        <span>EVMチェーンの再編後にVaultの入金記録を修正する方法</span>
+      </a>
+      <a class="article" href="https://nexuain.com/blog/coding-agent-network-credential-limits?lang=ja">
+        <time datetime="2026-12-06">2026年12月6日</time>
+        <span>コーディングエージェントのネットワークアクセスと認証情報の利用を制限する方法</span>
       </a>
     </section>
 
@@ -136,10 +147,10 @@
   </main>
 
   <footer>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <div class="links">
-      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn ↗</a>
-      <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 </body>

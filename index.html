@@ -50,15 +50,15 @@
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <nav aria-label="Main navigation">
       <a href="#work">Work</a>
       <a href="#writing">Writing</a>
       <a href="#about">About</a>
-      <span class="language">
-        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a> /
-        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español">ES</a> /
-        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語">日本語</a>
+      <span class="language" role="group" aria-label="Language">
+        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español">ES</a>
+        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語">JA</a>
       </span>
     </nav>
   </header>
@@ -66,27 +66,31 @@
   <main id="main">
     <section class="hero">
       <div>
+        <p class="role">Applied AI Engineer <span>·</span> Vigo, Spain</p>
         <h1>I build AI<br>agents that<br>do <span>real work.</span></h1>
-        <p>I take systems from technical discovery to production, across AI, distributed infrastructure and Ethereum.</p>
+        <p>I build the APIs, approval flows and infrastructure that let teams run agents on their own systems.</p>
         <div class="actions">
-          <a class="primary" href="#work">Explore my work ↓</a>
-          <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+          <a class="primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <figure>
-        <figcaption>Merged public PRs<small>Dec 2026</small></figcaption>
+        <figcaption>
+          <a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80&amp;type=pullrequests"><strong>262</strong> Merged public PRs</a>
+          <small>As of Dec 2026</small>
+        </figcaption>
         <div class="grid" aria-hidden="true"></div>
         <ul class="legend">
-          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire">Evenfire</a><b>142</b></li>
-          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments">Safe Deployments</a><b>56</b></li>
-          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module</a><b>50</b></li>
+          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Evenfire</a><b>142</b></li>
+          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Safe Deployments</a><b>56</b></li>
+          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Palmera Module</a><b>50</b></li>
           <li class="other">Other repositories<b>14</b></li>
         </ul>
       </figure>
     </section>
 
     <div class="stats" role="group" aria-label="Work as of December 2026">
-      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4,500+</span>Evenfire commits</a>
+      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4,543</span>Evenfire commits</a>
       <a href="#about"><span class="number">13+</span>Years in telecom</a>
       <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80"><span class="number">25+</span>EVM networks</a>
     </div>
@@ -94,38 +98,45 @@
     <section id="work">
       <h2>Selected work</h2>
       <details id="evenfire" open>
-        <summary><strong>Evenfire</strong><span>AI infrastructure</span></summary>
+        <summary><small aria-hidden="true">01</small><strong>Evenfire</strong><span>AI infrastructure</span></summary>
         <div class="case">
           <p>Two bots in the same Slack channel could mistake one approval for the other. I tied each pending tool request to the bot that issued it. When several requests are waiting, an ambiguous reply leaves them pending.</p>
           <p>I also build the agent runtime, integrate MCP tools and help services recover after interruptions on Kubernetes.</p>
-          <p><a href="https://github.com/evenfire-ai/evenfire">Explore Evenfire ↗</a></p>
+          <p><a href="https://github.com/evenfire-ai/evenfire">Explore Evenfire <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="safe">
-        <summary><strong>Safe &amp; Palmera Module</strong><span>Smart accounts</span></summary>
+        <summary><small aria-hidden="true">02</small><strong>Safe &amp; Palmera Module</strong><span>Smart accounts</span></summary>
         <div class="case">
           <p>Disconnecting a Safe could leave some roles active. I fixed how the Solidity module revokes multiple roles and added regression tests that check which permissions remain after disconnection.</p>
-          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module ↗</a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">My Safe deployments ↗</a></p>
+          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module <span aria-hidden="true">↗</span></a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">My Safe deployments <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="nexuain">
-        <summary><strong>Nexuain</strong><span>Applied AI</span></summary>
+        <summary><small aria-hidden="true">03</small><strong>Nexuain</strong><span>Applied AI</span></summary>
         <div class="case">
           <p>I founded Nexuain to help businesses automate workflows. I work with the people who run the process to decide which steps an agent can take, when to ask for approval and how to recover from an interruption. I build the web applications, APIs and integrations that put those decisions into practice.</p>
-          <p><a href="https://nexuain.com/">Visit Nexuain ↗</a> · <a href="https://nexuain.com/blog/coding-agent-network-credential-limits">Network and credential limits for agents ↗</a></p>
+          <p><a href="https://nexuain.com/">Visit Nexuain <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
     </section>
 
     <section id="writing">
-      <h2>Writing</h2>
+      <div class="section-title">
+        <h2>Writing</h2>
+        <a href="https://nexuain.com/blog">All articles <span aria-hidden="true">↗</span></a>
+      </div>
       <a class="article" href="https://nexuain.com/blog/coding-agent-hooks">
         <time datetime="2026-12-09">Dec 9, 2026</time>
-        <span>How Claude Code and Codex hooks handle tool calls ↗</span>
+        <span>How Claude Code and Codex hooks handle tool calls</span>
       </a>
       <a class="article" href="https://nexuain.com/blog/evm-vault-deposit-indexer-reorg-recovery">
         <time datetime="2026-12-09">Dec 9, 2026</time>
-        <span>Recovering vault deposits after an EVM chain reorganization ↗</span>
+        <span>Recovering vault deposits after an EVM chain reorganization</span>
+      </a>
+      <a class="article" href="https://nexuain.com/blog/coding-agent-network-credential-limits">
+        <time datetime="2026-12-06">Dec 6, 2026</time>
+        <span>Limiting network access and credentials for coding agents</span>
       </a>
     </section>
 
@@ -136,10 +147,10 @@
   </main>
 
   <footer>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <div class="links">
-      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn ↗</a>
-      <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 </body>

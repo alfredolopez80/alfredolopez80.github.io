@@ -50,15 +50,15 @@
 <body id="top">
   <a class="skip" href="#main">Saltar al contenido</a>
   <header>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <nav aria-label="Navegación principal">
       <a href="#work">Proyectos</a>
       <a href="#writing">Artículos</a>
       <a href="#about">Sobre mí</a>
-      <span class="language">
-        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English">EN</a> /
-        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a> /
-        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語">日本語</a>
+      <span class="language" role="group" aria-label="Idioma">
+        <a href="/?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+        <a href="/es/?lang=es" lang="es" hreflang="es" aria-label="Español" aria-current="page">ES</a>
+        <a href="/ja/?lang=ja" lang="ja" hreflang="ja" aria-label="日本語">JA</a>
       </span>
     </nav>
   </header>
@@ -66,66 +66,77 @@
   <main id="main">
     <section class="hero">
       <div>
+        <p class="role">Ingeniero de IA aplicada <span>·</span> Vigo, España</p>
         <h1>Desarrollo<br>agentes de IA<br><span>para producción.</span></h1>
-        <p>Desde el análisis del problema hasta el despliegue, trabajo con IA, sistemas distribuidos y Ethereum.</p>
+        <p>Diseño las API, los flujos de aprobación y la infraestructura para que cada equipo ejecute agentes en sus propios sistemas.</p>
         <div class="actions">
-          <a class="primary" href="#work">Ver proyectos ↓</a>
-          <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+          <a class="primary" href="#work">Ver proyectos <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <figure>
-        <figcaption>PR públicos fusionados<small>Dic 2026</small></figcaption>
+        <figcaption>
+          <a href="https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aalfredolopez80&amp;type=pullrequests"><strong>262</strong> PR públicos fusionados</a>
+          <small>Hasta dic 2026</small>
+        </figcaption>
         <div class="grid" aria-hidden="true"></div>
         <ul class="legend">
-          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire">Evenfire</a><b>142</b></li>
-          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments">Safe Deployments</a><b>56</b></li>
-          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module</a><b>50</b></li>
+          <li class="platform"><a href="https://github.com/evenfire-ai/evenfire/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Evenfire</a><b>142</b></li>
+          <li class="deployments"><a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Safe Deployments</a><b>56</b></li>
+          <li class="module"><a href="https://github.com/keyper-labs/PalmeraModule/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Palmera Module</a><b>50</b></li>
           <li class="other">Otros repositorios<b>14</b></li>
         </ul>
       </figure>
     </section>
 
     <div class="stats" role="group" aria-label="Actividad a diciembre de 2026">
-      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4500+</span>Commits en Evenfire</a>
-      <a href="#about"><span class="number">13+</span>Años en redes</a>
+      <a href="https://github.com/evenfire-ai/evenfire/commits/main/?author=alfredolopez80"><span class="number">4543</span>Commits en Evenfire</a>
+      <a href="#about"><span class="number">13+</span>Años en telecom</a>
       <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80"><span class="number">25+</span>Redes EVM</a>
     </div>
 
     <section id="work">
       <h2>Proyectos destacados</h2>
       <details id="evenfire" open>
-        <summary><strong>Evenfire</strong><span>Infraestructura de IA</span></summary>
+        <summary><small aria-hidden="true">01</small><strong>Evenfire</strong><span>Infraestructura de IA</span></summary>
         <div class="case">
           <p>Dos bots en un mismo canal de Slack podían confundir una aprobación. Vinculé cada solicitud de uso de herramientas al bot que la generó. Si hay varias solicitudes pendientes y la respuesta es ambigua, todas quedan en espera.</p>
           <p>También desarrollo el entorno de ejecución de agentes, las integraciones MCP y los mecanismos de recuperación de servicios en Kubernetes.</p>
-          <p><a href="https://github.com/evenfire-ai/evenfire">Explorar Evenfire ↗</a></p>
+          <p><a href="https://github.com/evenfire-ai/evenfire">Explorar Evenfire <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="safe">
-        <summary><strong>Safe &amp; Palmera Module</strong><span>Cuentas inteligentes</span></summary>
+        <summary><small aria-hidden="true">02</small><strong>Safe &amp; Palmera Module</strong><span>Cuentas inteligentes</span></summary>
         <div class="case">
           <p>Al desconectar una cuenta Safe podían quedar roles activos. Corregí la revocación de múltiples roles en el módulo de Solidity y añadí pruebas de regresión para verificar los permisos tras la desconexión.</p>
-          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module ↗</a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Mis despliegues de Safe ↗</a></p>
+          <p><a href="https://github.com/keyper-labs/PalmeraModule">Palmera Module <span aria-hidden="true">↗</span></a> · <a href="https://github.com/safe-global/safe-deployments/pulls?q=is%3Apr+is%3Amerged+author%3Aalfredolopez80">Mis despliegues de Safe <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
       <details id="nexuain">
-        <summary><strong>Nexuain</strong><span>IA aplicada</span></summary>
+        <summary><small aria-hidden="true">03</small><strong>Nexuain</strong><span>IA aplicada</span></summary>
         <div class="case">
           <p>Fundé Nexuain para ayudar a empresas a automatizar procesos. Con los equipos que los ejecutan, defino qué pasos puede dar un agente, cuándo debe pedir aprobación y cómo retomar una tarea interrumpida. Desarrollo las aplicaciones web, las API y las integraciones que hacen posible ese flujo.</p>
-          <p><a href="https://nexuain.com/?lang=es">Visitar Nexuain ↗</a> · <a href="https://nexuain.com/blog/coding-agent-network-credential-limits?lang=es">Límites de red y credenciales para agentes ↗</a></p>
+          <p><a href="https://nexuain.com/?lang=es">Visitar Nexuain <span aria-hidden="true">↗</span></a></p>
         </div>
       </details>
     </section>
 
     <section id="writing">
-      <h2>Artículos</h2>
+      <div class="section-title">
+        <h2>Artículos</h2>
+        <a href="https://nexuain.com/blog?lang=es">Todos los artículos <span aria-hidden="true">↗</span></a>
+      </div>
       <a class="article" href="https://nexuain.com/blog/coding-agent-hooks?lang=es">
         <time datetime="2026-12-09">9 dic 2026</time>
-        <span>Cómo controlar llamadas con hooks en Claude Code y Codex ↗</span>
+        <span>Cómo controlar llamadas con hooks en Claude Code y Codex</span>
       </a>
       <a class="article" href="https://nexuain.com/blog/evm-vault-deposit-indexer-reorg-recovery?lang=es">
         <time datetime="2026-12-09">9 dic 2026</time>
-        <span>Cómo recuperar depósitos de un vault tras una reorganización de la cadena EVM ↗</span>
+        <span>Cómo recuperar depósitos de un vault tras una reorganización de la cadena EVM</span>
+      </a>
+      <a class="article" href="https://nexuain.com/blog/coding-agent-network-credential-limits?lang=es">
+        <time datetime="2026-12-06">6 dic 2026</time>
+        <span>Cómo limitar el acceso a la red y a las credenciales de los agentes de código</span>
       </a>
     </section>
 
@@ -136,10 +147,10 @@
   </main>
 
   <footer>
-    <a class="brand" href="#top"><span aria-hidden="true">AL</span>Alfredo López</a>
+    <a class="brand" href="#top"><img src="/monogram.svg" width="38" height="38" alt="">Alfredo López</a>
     <div class="links">
-      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn ↗</a>
-      <a href="https://github.com/alfredolopez80">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/alfredolopez80/">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/alfredolopez80">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
 </body>
